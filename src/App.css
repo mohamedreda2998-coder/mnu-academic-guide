@@ -1,0 +1,85 @@
+.section-shell {
+  padding-block: clamp(4.5rem, 9vw, 7.5rem);
+}
+
+.section-heading {
+  max-width: 43rem;
+  margin-bottom: var(--space-10);
+}
+
+.section-heading__eyebrow {
+  margin-bottom: var(--space-3);
+  color: var(--color-accent-strong);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.section-heading h2 {
+  font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+  letter-spacing: -0.035em;
+}
+
+.section-heading > p:last-child {
+  max-width: 38rem;
+  color: var(--color-text-muted);
+}
+
+.section-heading--centered {
+  margin-inline: auto;
+  text-align: center;
+}
+
+.section-heading--centered > p:last-child {
+  margin-inline: auto;
+}
+
+.skip-link {
+  position: absolute;
+  z-index: 30;
+  top: var(--space-3);
+  inset-inline-start: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  transform: translateY(-160%);
+  border-radius: var(--radius-sm);
+  color: var(--color-on-primary);
+  background: var(--color-primary);
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .area-card {
+    animation: reveal-card 650ms both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 30%;
+  }
+
+  .area-card:nth-child(2) {
+    animation-delay: 80ms;
+  }
+
+  .area-card:nth-child(3) {
+    animation-delay: 160ms;
+  }
+
+  .area-card:nth-child(4) {
+    animation-delay: 240ms;
+  }
+
+  @keyframes reveal-card {
+    from {
+      opacity: 0.25;
+      transform: translateY(1rem);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}

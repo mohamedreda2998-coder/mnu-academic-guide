@@ -1,0 +1,86 @@
+.journey-section {
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgb(215 173 50 / 8%), transparent 33rem),
+    var(--color-background);
+}
+
+.journey-steps {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-6);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.journey-steps::before {
+  position: absolute;
+  top: 1.45rem;
+  inset-inline: 7%;
+  height: 1px;
+  background: var(--color-border);
+  content: "";
+}
+
+.journey-step {
+  position: relative;
+  padding-top: var(--space-12);
+}
+
+.journey-step__number {
+  position: absolute;
+  top: 0;
+  inset-inline-start: 0;
+  display: grid;
+  width: 2.9rem;
+  height: 2.9rem;
+  place-items: center;
+  border: 1px solid rgb(215 173 50 / 65%);
+  border-radius: 50%;
+  color: var(--color-primary);
+  background: var(--color-surface);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
+  box-shadow: 0 0 0 0.4rem var(--color-background);
+}
+
+.journey-step h3 {
+  margin-bottom: var(--space-2);
+  font-size: var(--font-size-lg);
+}
+
+.journey-step p {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+@media (max-width: 52rem) {
+  .journey-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: var(--space-8);
+  }
+
+  .journey-steps::before {
+    display: none;
+  }
+}
+
+@media (max-width: 36rem) {
+  .journey-steps {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+
+  .journey-step {
+    min-height: 3rem;
+    padding-top: 0;
+    padding-inline-start: 3.75rem;
+  }
+
+  .journey-step__number {
+    width: 2.65rem;
+    height: 2.65rem;
+  }
+}

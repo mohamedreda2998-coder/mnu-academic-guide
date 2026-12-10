@@ -1,0 +1,92 @@
+.closing-section {
+  padding-block: 0 clamp(4.5rem, 9vw, 7rem);
+  background: var(--color-surface);
+}
+
+.closing-panel {
+  position: relative;
+  display: flex;
+  min-height: 17rem;
+  overflow: hidden;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-8);
+  padding: clamp(2rem, 5vw, 4rem);
+  border-radius: var(--radius-lg);
+  color: var(--color-on-primary);
+  background:
+    radial-gradient(circle at 88% 18%, rgb(215 173 50 / 18%), transparent 20rem),
+    var(--color-primary);
+}
+
+.closing-panel__copy {
+  position: relative;
+  z-index: 1;
+  max-width: 40rem;
+}
+
+.closing-panel__eyebrow {
+  margin-bottom: var(--space-3);
+  color: var(--color-accent);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.closing-panel h2 {
+  max-width: 17ch;
+  color: inherit;
+  font-size: clamp(1.8rem, 3.8vw, 2.75rem);
+}
+
+.closing-panel__copy > p:last-child {
+  max-width: 33rem;
+  margin-bottom: 0;
+  color: rgb(255 255 255 / 74%);
+}
+
+.closing-panel > .button {
+  position: relative;
+  z-index: 1;
+  min-width: max-content;
+  gap: var(--space-3);
+  border-color: rgb(255 255 255 / 35%);
+  color: var(--color-primary);
+  background: var(--color-surface);
+}
+
+.closing-panel > .button:hover {
+  background: var(--color-accent-subtle);
+}
+
+.closing-panel__ring {
+  position: absolute;
+  top: -9rem;
+  inset-inline-end: 14%;
+  width: 27rem;
+  aspect-ratio: 1;
+  border: 1px solid rgb(255 255 255 / 12%);
+  border-radius: 50%;
+}
+
+.closing-panel__ring::before,
+.closing-panel__ring::after {
+  position: absolute;
+  inset: 2rem;
+  border: 1px solid rgb(255 255 255 / 10%);
+  border-radius: 50%;
+  content: "";
+}
+
+.closing-panel__ring::after {
+  inset: 4rem;
+  border-color: rgb(215 173 50 / 28%);
+}
+
+@media (max-width: 48rem) {
+  .closing-panel {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

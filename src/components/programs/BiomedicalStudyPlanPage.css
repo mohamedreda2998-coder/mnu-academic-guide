@@ -1,0 +1,534 @@
+.study-plan__hero {
+  padding-block: clamp(2.5rem, 6vw, 4.5rem);
+  border-bottom: 1px solid var(--color-border);
+  background:
+    radial-gradient(
+      ellipse at 84% 12%,
+      var(--color-accent-subtle),
+      transparent 30rem
+    ),
+    linear-gradient(180deg, var(--color-surface), var(--color-background));
+}
+
+.study-plan__details {
+  min-width: 7rem;
+}
+
+.study-plan__details summary {
+  color: var(--color-primary);
+  cursor: pointer;
+  font-weight: var(--font-weight-semibold);
+}
+
+.study-plan__details dl {
+  display: grid;
+  gap: var(--space-2);
+  min-width: 15rem;
+  margin: var(--space-3) 0 0;
+}
+
+.study-plan__details dl div {
+  display: grid;
+  grid-template-columns: minmax(6rem, auto) 1fr;
+  gap: var(--space-2);
+}
+
+.study-plan__details dt {
+  color: var(--color-text-muted);
+}
+
+.study-plan__details dd {
+  margin: 0;
+}
+
+.study-plan__breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-8);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.study-plan__breadcrumb a {
+  color: var(--color-primary);
+  font-weight: var(--font-weight-semibold);
+  text-decoration: none;
+}
+
+.study-plan__eyebrow {
+  margin-bottom: var(--space-3);
+  color: var(--color-accent-strong);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+}
+
+.study-plan h1 {
+  margin-bottom: var(--space-4);
+  font-size: clamp(2.25rem, 5vw, 4rem);
+}
+
+.study-plan__hero-note {
+  max-width: 44rem;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-lg);
+}
+
+.study-plan__section-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-block: var(--space-6);
+  padding: var(--space-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.study-plan__section-nav a {
+  display: flex;
+  min-height: 2.75rem;
+  align-items: center;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  text-decoration: none;
+}
+
+.study-plan__section-nav a:hover,
+.study-plan__section-nav a[aria-current] {
+  color: var(--color-primary);
+  background: var(--color-primary-subtle);
+}
+
+.study-plan__summary {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+
+.study-plan__summary article {
+  display: flex;
+  min-height: 7rem;
+  flex-direction: column;
+  justify-content: center;
+  padding: var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.study-plan__summary span {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.study-plan__summary strong {
+  margin-top: var(--space-2);
+  color: var(--color-primary);
+  font-size: clamp(1.35rem, 3vw, 2rem);
+}
+
+.study-plan__structure-summary {
+  margin-block: var(--space-3) 0;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.study-plan__notice {
+  padding: var(--space-3) var(--space-4);
+  border-inline-start: 3px solid var(--color-accent);
+  color: var(--color-text-muted);
+  background: var(--color-surface-muted);
+}
+
+.study-plan__translation-note,
+.study-plan__notation-note {
+  padding: var(--space-3) var(--space-4);
+  border-inline-start: 3px solid var(--color-accent);
+  color: var(--color-text-muted);
+  background: var(--color-surface-muted);
+  font-size: var(--font-size-sm);
+}
+
+.study-plan__review-badge {
+  display: inline-block;
+  margin-inline-start: var(--space-2);
+  padding: 0.125rem var(--space-2);
+  border-radius: var(--radius-full);
+  color: var(--color-warning);
+  background: var(--color-accent-subtle);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  white-space: nowrap;
+}
+
+.study-plan__course-type {
+  display: inline-flex;
+  align-items: center;
+  margin-inline-start: var(--space-2);
+  padding: 0.125rem var(--space-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  color: var(--color-primary);
+  background: var(--color-primary-subtle);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  white-space: nowrap;
+}
+
+.study-plan__course-type--elective {
+  color: var(--color-accent-strong);
+  background: var(--color-accent-subtle);
+}
+
+.study-plan__course-type--practical-training {
+  color: var(--color-success);
+  background: var(--color-surface-muted);
+}
+
+.study-plan__course-type--graduation-project,
+.study-plan__course-type--clinical-engineering {
+  color: var(--color-secondary);
+  background: var(--color-surface-muted);
+}
+
+.study-plan__section {
+  padding-block: clamp(3.5rem, 7vw, 5.5rem);
+  scroll-margin-top: 7rem;
+}
+
+.study-plan__section--tinted {
+  margin-inline: calc(var(--container-gutter) * -1);
+  padding-inline: var(--container-gutter);
+  background: var(--color-surface-muted);
+}
+
+.study-plan__section-heading h2 {
+  margin-bottom: 0;
+  font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+}
+
+.study-plan__search {
+  position: relative;
+  max-width: 38rem;
+  margin-block: var(--space-6);
+}
+
+.study-plan__search label {
+  display: block;
+  margin-bottom: var(--space-2);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+}
+
+.study-plan__search input {
+  width: 100%;
+  min-height: 3rem;
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  color: var(--color-text);
+  background: var(--color-surface);
+}
+
+.study-plan__search input:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.study-plan__search-results {
+  position: relative;
+  z-index: 1;
+  max-height: 20rem;
+  overflow-y: auto;
+  margin-top: var(--space-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-md);
+}
+
+.study-plan__search-results p {
+  margin: 0;
+  padding: var(--space-4);
+  color: var(--color-text-muted);
+}
+
+.study-plan__search-results ul {
+  display: grid;
+  margin: 0;
+  padding: var(--space-2);
+  list-style: none;
+}
+
+.study-plan__search-results button {
+  display: grid;
+  width: 100%;
+  gap: var(--space-1);
+  padding: var(--space-3);
+  border: 0;
+  border-radius: var(--radius-sm);
+  color: var(--color-text);
+  text-align: start;
+  background: transparent;
+  cursor: pointer;
+}
+
+.study-plan__search-results button:hover,
+.study-plan__search-results button:focus-visible {
+  background: var(--color-surface-muted);
+}
+
+.study-plan__search-results button:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: -2px;
+}
+
+.study-plan__search-results button > span:first-child {
+  color: var(--color-accent-strong);
+  font-weight: var(--font-weight-bold);
+}
+
+.study-plan__search-results small {
+  color: var(--color-text-muted);
+}
+
+.study-plan__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-block: var(--space-6);
+}
+
+.study-plan__filters button {
+  min-height: 2.5rem;
+  padding: var(--space-2) var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  color: var(--color-text);
+  background: var(--color-surface);
+  cursor: pointer;
+}
+
+.study-plan__filters button.is-active {
+  border-color: var(--color-primary);
+  color: var(--color-on-primary);
+  background: var(--color-primary);
+}
+
+.study-plan__semester-selector {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  margin-block: var(--space-4) var(--space-6);
+}
+
+.study-plan__semester-selector > span {
+  margin-inline-end: var(--space-2);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+}
+
+.study-plan__semester-selector button {
+  min-height: 2.5rem;
+  padding: var(--space-2) var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  color: var(--color-text);
+  background: var(--color-surface);
+  cursor: pointer;
+}
+
+.study-plan__semester-selector button.is-active {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+  background: var(--color-primary-subtle);
+}
+
+.study-plan__filters button:focus-visible,
+.study-plan__semester-selector button:focus-visible,
+.study-plan__details summary:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+.study-plan__semesters {
+  display: grid;
+  gap: var(--space-6);
+}
+
+.study-plan__semester {
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.study-plan__semester header {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-5);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.study-plan__semester header p {
+  margin-bottom: var(--space-1);
+  color: var(--color-text-muted);
+}
+
+.study-plan__semester header h3 {
+  margin: 0;
+}
+
+.study-plan__semester dl {
+  display: flex;
+  gap: var(--space-4);
+  margin: 0;
+}
+
+.study-plan__semester dl div {
+  text-align: center;
+}
+
+.study-plan__semester dt {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.study-plan__semester dd {
+  margin: var(--space-1) 0 0;
+  color: var(--color-primary);
+  font-weight: var(--font-weight-bold);
+}
+
+.study-plan__table-wrap {
+  overflow-x: auto;
+}
+
+.study-plan__table-wrap:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+.study-plan table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--font-size-sm);
+}
+
+.study-plan caption {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+.study-plan th,
+.study-plan td {
+  padding: var(--space-3);
+  border-bottom: 1px solid var(--color-border);
+  text-align: start;
+  vertical-align: top;
+}
+
+.study-plan thead th {
+  color: var(--color-text-muted);
+  background: var(--color-surface-muted);
+  white-space: nowrap;
+}
+
+.study-plan tbody th {
+  color: var(--color-primary);
+  white-space: nowrap;
+}
+
+.study-plan__source {
+  margin: 0;
+  padding: var(--space-4) var(--space-5);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.study-plan__rule {
+  max-width: 52rem;
+  margin-bottom: var(--space-6);
+  color: var(--color-text);
+  font-size: var(--font-size-lg);
+}
+
+.study-plan__elective-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.study-plan__elective-grid article {
+  min-height: 10rem;
+  padding: var(--space-5);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.study-plan__elective-grid code {
+  color: var(--color-accent-strong);
+  font-weight: var(--font-weight-bold);
+}
+
+.study-plan__elective-grid h3 {
+  margin: var(--space-3) 0 var(--space-4);
+  font-size: var(--font-size-base);
+}
+
+.study-plan__elective-grid p {
+  margin: 0;
+  color: var(--color-text-muted);
+}
+
+.study-plan__elective-grid + .study-plan__source {
+  padding-inline: 0;
+}
+
+@media (max-width: 900px) {
+  .study-plan__summary {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .study-plan__elective-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .study-plan__summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .study-plan__semester header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .study-plan__semester dl {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .study-plan__elective-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .study-plan table {
+    min-width: 48rem;
+  }
+}

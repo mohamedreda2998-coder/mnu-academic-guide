@@ -1,0 +1,108 @@
+.program-explorer__hero {
+  padding-block: clamp(4rem, 8vw, 6.5rem);
+  border-bottom: 1px solid var(--color-border);
+  background:
+    radial-gradient(
+      ellipse at 82% 18%,
+      var(--color-accent-subtle),
+      transparent 30rem
+    ),
+    linear-gradient(180deg, var(--color-surface), var(--color-background));
+}
+
+.program-explorer__eyebrow {
+  margin-bottom: var(--space-3);
+  color: var(--color-accent-strong);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+}
+
+.program-explorer__hero h1 {
+  max-width: 18ch;
+  margin-bottom: var(--space-4);
+}
+
+.program-explorer__intro {
+  max-width: 43rem;
+  margin-bottom: 0;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-lg);
+}
+
+.program-explorer__catalog {
+  padding-block: clamp(3.5rem, 7vw, 6rem);
+}
+
+.program-explorer__section-heading {
+  margin-bottom: var(--space-6);
+}
+
+.program-explorer__section-heading h2 {
+  margin-bottom: 0;
+}
+
+.program-card {
+  max-width: 52rem;
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  transition:
+    border-color var(--transition-standard),
+    box-shadow var(--transition-standard),
+    transform var(--transition-standard);
+}
+
+.program-card:hover {
+  transform: translateY(-3px);
+  border-color: rgb(215 173 50 / 62%);
+  box-shadow: var(--shadow-md);
+}
+
+.program-card__meta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-6);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+}
+
+.program-card__index {
+  display: grid;
+  width: 2.5rem;
+  aspect-ratio: 1;
+  place-items: center;
+  border-radius: var(--radius-md);
+  color: var(--color-primary);
+  background: var(--color-primary-subtle);
+  letter-spacing: 0.06em;
+}
+
+.program-card h3 {
+  margin-bottom: var(--space-3);
+  font-size: clamp(1.35rem, 3vw, 1.75rem);
+}
+
+.program-card h3 a {
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.program-card h3 a:hover {
+  color: var(--color-primary);
+}
+
+.program-card > p {
+  max-width: 43rem;
+  margin-bottom: var(--space-6);
+  color: var(--color-text-muted);
+}
+
+.program-card__action {
+  min-height: 2.9rem;
+}
+
+@media (max-width: 36rem) {
+  .program-card__action {
+    width: 100%;
+  }
+}

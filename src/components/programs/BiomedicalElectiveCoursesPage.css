@@ -1,0 +1,488 @@
+.elective-courses__hero {
+  padding-block: clamp(2.5rem, 6vw, 4.5rem);
+  border-bottom: 1px solid var(--color-border);
+  background:
+    radial-gradient(
+      ellipse at 84% 12%,
+      var(--color-accent-subtle),
+      transparent 30rem
+    ),
+    linear-gradient(180deg, var(--color-surface), var(--color-background));
+}
+
+.elective-courses__breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-8);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.elective-courses__breadcrumb a,
+.elective-courses__section-nav a {
+  color: var(--color-primary);
+  font-weight: var(--font-weight-semibold);
+  text-decoration: none;
+}
+
+.elective-courses__eyebrow {
+  margin-bottom: var(--space-3);
+  color: var(--color-accent-strong);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+}
+
+.elective-courses h1 {
+  max-width: 26ch;
+  margin-bottom: var(--space-4);
+  font-size: clamp(2.25rem, 5vw, 4rem);
+}
+
+.elective-courses__hero-note {
+  max-width: 46rem;
+  margin-bottom: 0;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-lg);
+}
+
+.elective-courses__section-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-block: var(--space-6);
+  padding: var(--space-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.elective-courses__section-nav a {
+  display: flex;
+  min-height: 2.75rem;
+  align-items: center;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.elective-courses__section-nav a:hover,
+.elective-courses__section-nav a[aria-current] {
+  color: var(--color-primary);
+  background: var(--color-primary-subtle);
+}
+
+.elective-courses__overview {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(16rem, 0.8fr);
+  gap: var(--space-6);
+  align-items: center;
+  padding-block: var(--space-6);
+}
+
+.elective-courses__overview-heading {
+  max-width: 48rem;
+}
+
+.elective-courses__overview-heading h2,
+.elective-courses__catalog-heading h2,
+.elective-courses__selection h2,
+.elective-courses__details h2 {
+  margin-bottom: var(--space-3);
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+.elective-courses__overview-heading > p:last-child,
+.elective-courses__catalog-heading p,
+.elective-courses__selection > p:not(.elective-courses__eyebrow),
+.elective-courses__disclaimer {
+  color: var(--color-text-muted);
+}
+
+.elective-courses__requirement-summary {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+
+.elective-courses__requirement-summary article {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-5);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.elective-courses__requirement-summary strong {
+  color: var(--color-primary);
+  font-size: var(--font-size-3xl);
+  line-height: var(--line-height-tight);
+}
+
+.elective-courses__requirement-summary span {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.elective-courses__notice {
+  display: grid;
+  gap: var(--space-2);
+  margin-block: var(--space-4) var(--space-6);
+  padding: var(--space-4);
+  border-inline-start: 3px solid var(--color-accent);
+  color: var(--color-text-muted);
+  background: var(--color-surface-muted);
+  font-size: var(--font-size-sm);
+}
+
+.elective-courses__notice p {
+  margin: 0;
+}
+
+.elective-courses__workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(17rem, 0.7fr);
+  gap: var(--space-6);
+  align-items: start;
+  padding-bottom: var(--space-8);
+}
+
+.elective-courses__catalog {
+  min-width: 0;
+  scroll-margin-top: 7rem;
+}
+
+.elective-courses__catalog-heading,
+.elective-courses__details-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-4);
+  align-items: flex-start;
+  margin-bottom: var(--space-4);
+}
+
+.elective-courses__catalog-heading p {
+  margin-bottom: 0;
+}
+
+.elective-courses__course-count {
+  flex: 0 0 auto;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-full);
+  color: var(--color-primary);
+  background: var(--color-primary-subtle);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+}
+
+.elective-courses__filters {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(10rem, 0.45fr);
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.elective-courses__filters label {
+  display: grid;
+  gap: var(--space-2);
+  color: var(--color-text);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+}
+
+.elective-courses__filters input,
+.elective-courses__filters select {
+  width: 100%;
+  min-height: 2.9rem;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  color: var(--color-text);
+  background: var(--color-surface);
+  font: inherit;
+}
+
+.elective-courses__course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: var(--space-3);
+}
+
+.elective-courses__course-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding: var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.elective-courses__course-card--selected {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 1px var(--color-primary);
+}
+
+.elective-courses__course-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-2);
+  align-items: center;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xs);
+}
+
+.elective-courses__course-meta code,
+.elective-courses__selected-list code,
+.elective-courses__details code {
+  color: var(--color-primary);
+  font-family: var(--font-family-mono);
+  font-weight: var(--font-weight-bold);
+}
+
+.elective-courses__course-meta span {
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-full);
+  background: var(--color-surface-muted);
+}
+
+.elective-courses__course-card h3 {
+  flex: 1;
+  margin: 0;
+  font-size: var(--font-size-lg);
+  line-height: var(--line-height-normal);
+}
+
+.elective-courses__course-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.elective-courses__primary-button,
+.elective-courses__secondary-button {
+  min-height: 2.75rem;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font: inherit;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.elective-courses__primary-button {
+  color: var(--color-on-primary);
+  background: var(--color-primary);
+}
+
+.elective-courses__primary-button:hover:not(:disabled) {
+  background: var(--color-primary-hover);
+}
+
+.elective-courses__primary-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.72;
+}
+
+.elective-courses__secondary-button {
+  border-color: var(--color-border);
+  color: var(--color-primary);
+  background: var(--color-surface);
+}
+
+.elective-courses__secondary-button:hover {
+  background: var(--color-primary-subtle);
+}
+
+.elective-courses__selection {
+  position: sticky;
+  top: var(--space-6);
+  padding: var(--space-5);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-md);
+}
+
+.elective-courses__selection h2 {
+  font-size: var(--font-size-xl);
+}
+
+.elective-courses__selection-summary {
+  display: grid;
+  gap: var(--space-3);
+  margin-block: var(--space-5);
+}
+
+.elective-courses__selection-summary div {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding-bottom: var(--space-2);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.elective-courses__selection-summary dt {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.elective-courses__selection-summary dd {
+  margin: 0;
+  color: var(--color-primary);
+  font-weight: var(--font-weight-bold);
+}
+
+.elective-courses__selection-status {
+  padding: var(--space-3);
+  border-radius: var(--radius-sm);
+  color: var(--color-warning);
+  background: var(--color-surface-muted);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+}
+
+.elective-courses__selection-status--complete {
+  color: var(--color-success);
+  background: var(--color-surface-muted);
+}
+
+.elective-courses__selected-list {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.elective-courses__selected-list li,
+.elective-courses__selected-list li > span {
+  display: flex;
+  min-width: 0;
+  justify-content: space-between;
+  gap: var(--space-2);
+  align-items: center;
+}
+
+.elective-courses__selected-list li > span {
+  flex: 1;
+  flex-wrap: wrap;
+}
+
+.elective-courses__selected-list li > span > span {
+  min-width: 0;
+  font-size: var(--font-size-sm);
+}
+
+.elective-courses__selected-list button {
+  flex: 0 0 auto;
+  min-height: 2.5rem;
+  padding: var(--space-2);
+  border: 0;
+  border-radius: var(--radius-sm);
+  color: var(--color-error);
+  background: transparent;
+  cursor: pointer;
+  font: inherit;
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+}
+
+.elective-courses__selected-list button:hover {
+  background: var(--color-surface-muted);
+}
+
+.elective-courses__disclaimer {
+  margin: var(--space-5) 0 0;
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-border);
+  font-size: var(--font-size-xs);
+}
+
+.elective-courses__empty,
+.elective-courses__empty-selection {
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  color: var(--color-text-muted);
+  background: var(--color-surface-muted);
+}
+
+.elective-courses__details {
+  margin-bottom: var(--space-8);
+  padding: clamp(1.25rem, 4vw, 2rem);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.elective-courses__details-heading {
+  align-items: center;
+}
+
+.elective-courses__details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.elective-courses__details-grid > div {
+  min-width: 0;
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-muted);
+}
+
+.elective-courses__details dt {
+  margin-bottom: var(--space-2);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+}
+
+.elective-courses__details dd {
+  margin: 0;
+}
+
+.elective-courses__prerequisite-note,
+.elective-courses__source {
+  margin: var(--space-4) 0 0;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+@media (max-width: 900px) {
+  .elective-courses__workspace {
+    grid-template-columns: minmax(0, 1fr) minmax(15rem, 0.65fr);
+  }
+
+  .elective-courses__filters {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .elective-courses__overview,
+  .elective-courses__workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .elective-courses__selection {
+    position: static;
+  }
+
+  .elective-courses__details-grid {
+    grid-template-columns: 1fr;
+  }
+}
